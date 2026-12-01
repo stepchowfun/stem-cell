@@ -9,7 +9,7 @@ repository = "https://github.com/stepchowfun/stem-cell"
 license = "MIT"
 
 [dependencies]
-clap = { version = "4.6.8", features = ["derive"] }
+clap = { version = "4.6.10", features = ["derive"] }
 
 [lints]
 clippy.all = { level = "deny", priority = -1 }
