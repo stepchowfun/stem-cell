@@ -7,7 +7,7 @@ documentation = "https://github.com/stepchowfun/stem-cell"
 readme = "README.md"
 repository = "https://github.com/stepchowfun/stem-cell"
 license = "MIT"
-keywords = ["template", "hello-world", "release-automation", "cross-platform", "cli"]
+keywords = ["cli", "cross-platform", "hello-world", "release-automation", "template"]
 
 [dependencies]
 clap = { version = "4.6.10", features = ["derive"] }
