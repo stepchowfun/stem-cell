@@ -8,7 +8,7 @@ This repository can be used as a starting point for a new project. Follow these 
 
 1. Rename all references to `Stem Cell` and `stem-cell` accordingly.
 2. Reset the version (e.g., to `0.0.0`) in `[file:Cargo.toml]`.
-3. Replace the `keywords` in `[file:Cargo.toml]` with keywords that describe your project.
+3. Replace the `keywords` in `[file:Cargo.toml]` with keywords that describe the project.
 4. Run `cargo build` to update the version in `[file:Cargo.lock]`.
 5. Delete the entries in `[file:CHANGELOG.md]` except the one about the initial version.
 6. Follow the instructions in `[file:MAINTAINERS.md]` to configure the repository on GitHub.
