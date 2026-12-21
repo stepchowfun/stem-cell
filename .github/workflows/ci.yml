@@ -262,7 +262,8 @@ jobs:
           'artifacts/stem-cell-x86_64-apple-darwin' \
           'artifacts/stem-cell-aarch64-apple-darwin' \
           'artifacts/stem-cell-x86_64-pc-windows-msvc.exe' \
-          'artifacts/stem-cell-aarch64-pc-windows-msvc.exe'
+          'artifacts/stem-cell-aarch64-pc-windows-msvc.exe' \
+          'man/stem-cell.1'
         echo "Created release v$VERSION."
     - uses: stepchowfun/toast/.github/actions/toast@main
       with:

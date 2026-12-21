@@ -1,6 +1,6 @@
 [package]
 name = "stem-cell"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "A simple project to demonstrate the cross-platform release management process I use for my open source work."
 documentation = "https://github.com/stepchowfun/stem-cell"
